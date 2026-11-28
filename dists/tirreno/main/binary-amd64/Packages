@@ -92,7 +92,7 @@ Description: DistroClone Backup & Restore Tool
 Installed-Size: 404
 
 Package: distroclone-usb
-Version: 0.3.3
+Version: 0.4.0
 Architecture: all
 Maintainer: Franco Conidi <fconidi@gmail.com>
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, librsvg2-common, xorriso, fdisk, e2fsprogs, dosfstools, grub-common, grub2-common, grub-pc-bin, grub-efi-amd64-bin, udev, pkexec | policykit-1, polkitd | policykit-1, udisks2, cryptsetup-bin, initramfs-tools-core
@@ -100,11 +100,11 @@ Recommends: policykit-1-gnome | polkit-kde-agent-1 | mate-polkit, adwaita-icon-t
 Homepage: https://www.syslinuxos.com
 Priority: optional
 Section: admin
-Filename: pool/main/d/distroclone-usb/distroclone-usb_0.3.3_all.deb
-Size: 52044
-SHA256: 9fda7ffb83f9c514dd5f49fe342745e00cd926137b674619f0679566738a1102
-SHA1: 9e4dc72b3d7d44cf03b0011fd2da210ce4d16051
-MD5sum: 62ef58ef6e4d9fc4d0a55284be33156b
+Filename: pool/main/d/distroclone-usb/distroclone-usb_0.4.0_all.deb
+Size: 73836
+SHA256: e01de87d8d9bc9c16efdae67a75c7d8a948fe0af2a1efee822dd31339789e704
+SHA1: 6dc1a367ddae3923cc74fa20a25be40b83d5c44d
+MD5sum: 6b3f453b156aa499e364a20bddbf17f3
 Description: Create persistent live USB drives from Debian and Ubuntu desktop ISOs
  Graphical companion to distroClone and distroclone-backup.
  Creates GPT USB media with BIOS and unsigned x86-64 UEFI boot,

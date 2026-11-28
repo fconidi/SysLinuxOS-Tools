@@ -3,19 +3,19 @@ Label: SysLinuxOS-Tools
 Suite: tirreno
 Codename: tirreno
 Version: 13
-Date: Wed, 18 Nov 2026 16:36:30 UTC
+Date: Sat, 28 Nov 2026 17:15:08 UTC
 Architectures: amd64
 Components: main
 Description: SysLinuxOS Tools - official APT repository (SysLinuxOS packages)
 MD5Sum:
- 1a7abf16f381a69bf0888e34d4355b72 38868 main/binary-amd64/Packages
- 5f4da696f0bdb5e5ac09d211b306e5e6 13489 main/binary-amd64/Packages.gz
+ 31d027b7f1c3e34dfc1cc481a06dabca 38868 main/binary-amd64/Packages
+ 886cab57996bdaa509a0231129c0c63b 13490 main/binary-amd64/Packages.gz
  a0219dce73fcc36abf487cea3e4cd440 186 main/binary-amd64/Release
 SHA1:
- 67f5419c8c4f7163ea866689a7a694664f04767f 38868 main/binary-amd64/Packages
- ca709e9f5689be4cccf6840d12d5e2b51197dcf8 13489 main/binary-amd64/Packages.gz
+ 692a7f0f3e3e70bdfa9dcddf8e417cca80d8fc35 38868 main/binary-amd64/Packages
+ e49a3a617b04497dd254fe11de2b1b84d28587cc 13490 main/binary-amd64/Packages.gz
  f437fc4b7972a69ae4d0ee32531e58615251b34f 186 main/binary-amd64/Release
 SHA256:
- 81eab80a53319a949310abc4e6d25f99b73004484f0e6414a3593780aa435ef1 38868 main/binary-amd64/Packages
- 274ac97c83b983f7d896be7633d2b7d6771081749b6ef26bb7af4e0dfedcc622 13489 main/binary-amd64/Packages.gz
+ 404460fa53dc77957d73e68f2950864954ffdefe9c65b1a194b2f91eb1a0add1 38868 main/binary-amd64/Packages
+ 745529be7fc5ef0dc2325a7efe1e00d90031b80fe75d4c4cce4f29ad7c0fd57c 13490 main/binary-amd64/Packages.gz
  6e0d29238d718a52a8b8c325beac1a80a661b4f90eed6fe30a7634c4ec8a7bcb 186 main/binary-amd64/Release
