@@ -115,7 +115,7 @@ Description: Create persistent live USB drives from Debian and Ubuntu desktop IS
  Requires Secure Boot to be disabled. MX/antiX is not yet supported.
 
 Package: distroflash
-Version: 0.2.4
+Version: 0.2.5
 Architecture: all
 Maintainer: Franco Conidi <fconidi@gmail.com>
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, udisks2 (>= 2.9), util-linux, dosfstools, ntfs-3g, wimtools
@@ -123,11 +123,11 @@ Recommends: polkit-1-auth-agent
 Homepage: https://github.com/fconidi/DistroFlash
 Priority: optional
 Section: utils
-Filename: pool/main/d/distroflash/distroflash_0.2.4_all.deb
-Size: 128044
-SHA256: 727b32d66b9107dde7ebc8a9d59fba38f017f9c4dd721ae3667a8905e3a166d7
-SHA1: aca76668e20f0c6f0212d264e9dd086d5a119a4f
-MD5sum: 81d20c57c861b92802fa1d393c80787b
+Filename: pool/main/d/distroflash/distroflash_0.2.5_all.deb
+Size: 129236
+SHA256: 9bdabb1c6eef185caba9509dad1b468311f154e86aaeced92683bb7186561b89
+SHA1: ecc7570d15bca9826c7d7d7fc93053f5048171dd
+MD5sum: 5fdc7560ceb4881f6b06fe27b59b22b7
 Description: Create Linux and Windows bootable USB media
  Native GTK image writer with readback verification and Windows UEFI support.
 

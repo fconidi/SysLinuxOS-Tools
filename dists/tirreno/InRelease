@@ -6,35 +6,35 @@ Label: SysLinuxOS-Tools
 Suite: tirreno
 Codename: tirreno
 Version: 13
-Date: Sun, 29 Nov 2026 11:43:44 UTC
+Date: Mon, 07 Dec 2026 11:27:04 UTC
 Architectures: amd64
 Components: main
 Description: SysLinuxOS Tools - official APT repository (SysLinuxOS packages)
 MD5Sum:
- 2ae35094496ccfd0b28fc0576df5cf89 38885 main/binary-amd64/Packages
- 0eadaf88cee6a0b0111fbb2672f3aa19 13500 main/binary-amd64/Packages.gz
+ 7bcd1376855dc0c36dee54e29ff28f16 38885 main/binary-amd64/Packages
+ 64bfd8b846316aa1f6dbb4242b544605 13496 main/binary-amd64/Packages.gz
  a0219dce73fcc36abf487cea3e4cd440 186 main/binary-amd64/Release
 SHA1:
- 9f5c6a7ecf3b81afeda99da424c41a5bf0479c5c 38885 main/binary-amd64/Packages
- cc47a3547912252fa3c68658c211acedb2829822 13500 main/binary-amd64/Packages.gz
+ 744605baa461f612dd89e471ec57f3273f73036f 38885 main/binary-amd64/Packages
+ 3d6cf085cdd6a8a9b2303737b2bc21594555cda8 13496 main/binary-amd64/Packages.gz
  f437fc4b7972a69ae4d0ee32531e58615251b34f 186 main/binary-amd64/Release
 SHA256:
- cbb41cca2ffddae30a53f6ad939a40f9330a235f49e2c0b3a2cde0d54cd2ebb9 38885 main/binary-amd64/Packages
- f7b8ac5f57746266b5afba86ba0edc04dd8710f8d7c57294bc6fdb6a20e459e0 13500 main/binary-amd64/Packages.gz
+ 3d5a6ce43deec101e17f38eba92fa6d2c701333c60ec5da8f44c5b08310808fd 38885 main/binary-amd64/Packages
+ 5f914a5ec06d6d418da0ee2b8fbd64e4c655f9a36c11430af25a8d4bf66cc268 13496 main/binary-amd64/Packages.gz
  6e0d29238d718a52a8b8c325beac1a80a661b4f90eed6fe30a7634c4ec8a7bcb 186 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEFf8UYf8D5nAByK6MX63K9FvD+h0FAmsMD/AACgkQX63K9FvD
-+h1gqw//f/sLXJ3TqU/dsIzXXRhfNY+GF7jzuAG/p6UEoGO0fO+POHW+vAZVkOoA
-g3R/LD/uq7ZOHXlgd727yLnLLtauMhAYtU1ei7tPXhFy1QQUOyH+MeeiJs7cPjlR
-ME/q5GdFFOUGpoKJgrqUq3/QS5OuxLr5+mgnR3VCLZPmRJLTcFKwxuSir2+X3MtP
-lRR6rma0LaqUEcb5o2y+4AZRdFYf6EcOnlU3lGYKcr0A51EF4cKe1nZdTDJpSkgO
-uUpiNqJFfXlwkvaJLp+aBWS3mRmhl4aszmAHaOfdgae/hOJrZuCmdFrkDLM+OnKQ
-Z12VLvoNk7YcV9kRtYew4v3fbGzVOHhI4hk8sJhwwsc0I9H0mbnMP5I6jzM7LNrX
-P0IBF+ZSwQqH2O46QynTQoVp/I5ZakH3v70MMdX6UoEOpIjWncW2bYb1LmgZMfm/
-tShGz9wOc4cJLf6Cseow57PGuPBH0QiImwRaWTy6ZKmSvQNLu26NRgF6kynymYek
-cf6w0pzwqt6ln0jCl7rJJD193SiVQMkg0TcXm8BCsuFVeuVr6Fqqo6iWSTwzzAjS
-rBbKGI9nahXZBVasPqDTG3lrs+V31GY3W4qHxzz4tCTZgqEMaOj6FeMZY/EdO/97
-s4cUfKtHlxdqMfksUB6uHVC/szP20hmGnHH0NhWv5QOLPQxeZQk=
-=RfTn
+iQIzBAEBCgAdFiEEFf8UYf8D5nAByK6MX63K9FvD+h0FAmsWmAgACgkQX63K9FvD
++h1ePxAAgNfQCX/JSpdwA0Wuxx9vtKU5RXrXFyR46xV1GTGcWYWQN79JQiObgHxH
+D0VfgW/y+nNwF05qG7w6ucWVwxMjZl7FBxPnnlzcgbKQp3QTImDzsZZwsvIpzd5I
+q5RwnTKBsEIvLEK2KYgGqu8/XiIAIJ7Gguy4/yBHYeQxs2qBa9RUCOAump/eWKse
+TF8de9zEl1B+5JW1v5PL7+2NsaxJ1IQw1qMLmW0XdfeuHuyppqUJgRDgjwPmpsk6
+qvPgaIkrHZlYOZMvBGuEaoVOl3ElICCImB7HtzMMuwkeQ0w9RjvqNitqaW70/K+q
+XAL5wRUx7gJcUC7hU1HB8M0qPaMk3X75gbGgSZlBh7Dok3u27mDwG8++Q7PinTHV
+yCfSBySJHe7myJBQrl3/s2c2znY+qLjfv+H7FTXvGo0TH+pPZ5sTOaGv+Hn7KKqv
+SrbNuILvAStXTvTJ6TXpKrTb38f3FQ7nTjqb98/lc1fa4jcoHg/hzVYSrDqmXBSr
+rxN5/0rFS5JRtQiOgNzDdM4eXmYR0A0dIc3N7b6G1ktE4kY5EJb3QxbmbLhom1v1
+9USWo3LHmBw6wmpSNq/TOeJj2kYi0BGmCGTsd4ALX+V7Syaag1WIZeEmdWTQrUog
+Y/fKPbMoet5c8IqhKvcZpV24h/Ya8uM8NA4FvRd/adUmxOA5AUA=
+=Vh+O
 -----END PGP SIGNATURE-----
