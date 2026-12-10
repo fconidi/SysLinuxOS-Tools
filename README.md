@@ -70,6 +70,7 @@ sudo apt update
 | `syslinuxos-snapshots` | Btrfs snapshots and rollback: snapper, snapshots in the GRUB menu and the `syslinuxos-rollback` helper (distributed only through this repository) |
 | [`syslinuxos-network-neighbors`](https://github.com/fconidi/syslinuxos-network-neighbors) | Show the switch, port and VLAN ID directly connected to each interface using LLDP |
 | [`vlanmanager`](https://github.com/fconidi/VlanManager) | Create and manage 802.1Q VLANs on wired interfaces through NetworkManager |
+| [`ssh-easygui`](https://github.com/fconidi/ssh-easygui) | Named SSH connections with per-host keys and pinned host keys (also: `ssh-easygui-desktop` GTK front-end, `ssh-easygui-receive` for inbound access) |
 | [`syslinuxos-nvidia-setup`](https://github.com/fconidi/syslinuxos-nvidia-setup) | NVIDIA driver setup with optional CUDA for SysLinuxOS 13 and Debian 13 amd64 |
 | [`terminal-router`](https://github.com/fconidi/terminal-router) | tmux session recorder for AI-assisted router work |
 | [`terminal-system`](https://github.com/fconidi/terminal-system) | AI-assisted two-panel terminal (natural language -> shell commands) |
