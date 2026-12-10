@@ -254,6 +254,60 @@ Description: AirPods control application for Linux
  Upstream: https://github.com/librepods-org/librepods (GPL-3.0)
  Built from source for SysLinuxOS by Franco Conidi.
 
+Package: ssh-easygui
+Version: 0.4.10
+Architecture: all
+Maintainer: Franco Conidi <fconidi@gmail.com>
+Depends: python3 (>= 3.11), openssh-client
+Recommends: pkexec | policykit-1
+Suggests: rsync, sshfs
+Priority: optional
+Section: net
+Filename: pool/main/s/ssh-easygui/ssh-easygui_0.4.10_all.deb
+Size: 42896
+SHA256: ba043d2648058e6b702b93e6736d2b798c4b20666332993f25713f87dbcf9491
+SHA1: bd0c4bfd62cd1fe1f43a201c93d9b7570d7fa954
+MD5sum: 30ca0f9d1c461643b27aae024271eeb5
+Description: SSH EasyGUI: named SSH connections with per-host keys and pinned host keys
+ Command line tool on top of OpenSSH. A profile keeps a stable name apart from
+ the current address, uses its own key, pins the server host key before any
+ password is sent and installs the public key once. Also manages the public
+ keys authorised to log in to this account. Works on machines without a display.
+
+Package: ssh-easygui-desktop
+Version: 0.4.10
+Architecture: all
+Maintainer: Franco Conidi <fconidi@gmail.com>
+Depends: ssh-easygui (= 0.4.10), python3, python3-gi, gir1.2-gtk-4.0, gir1.2-vte-3.91
+Priority: optional
+Section: net
+Filename: pool/main/s/ssh-easygui-desktop/ssh-easygui-desktop_0.4.10_all.deb
+Size: 16148
+SHA256: 04271b3548e7d14fd9f085823810745e5a06dc6bed50c7b22bfb06013c788d84
+SHA1: 8d68e617b052b201a90544ed72db3f820863b2dd
+MD5sum: 742cc4d29bda769957e8afbb08f31e97
+Description: SSH EasyGUI graphical interface with built-in terminal
+ GTK 4 window with connections, keys and access to this computer, and an
+ integrated terminal tab for each session. It does not install or start an
+ SSH server.
+
+Package: ssh-easygui-receive
+Version: 0.4.10
+Architecture: all
+Maintainer: Franco Conidi <fconidi@gmail.com>
+Depends: ssh-easygui (= 0.4.10), openssh-server
+Priority: optional
+Section: net
+Filename: pool/main/s/ssh-easygui-receive/ssh-easygui-receive_0.4.10_all.deb
+Size: 4432
+SHA256: 291fd01bb4b16fd5896d3c4bc8a6e1c09c97db6919e087f81a7ed0a3d00f6894
+SHA1: 5a2cdcd383c794ba0403af09b8ead943a1789b8c
+MD5sum: ec6f683766594ac581593f1f4da2ceff
+Description: Receive SSH connections with ssh-easygui
+ Optional component for computers that must accept SSH logins: it depends on
+ the OpenSSH server so that ssh-easygui can show its state and manage the keys
+ authorised for this account. Install it only on machines that need it.
+
 Package: syslinuxos-anonimo
 Version: 2026.10.3
 Architecture: all
