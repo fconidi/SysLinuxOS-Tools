@@ -372,6 +372,27 @@ Description: repair an installed SysLinuxOS GRUB bootloader from a Live session
  Offers graphical unlocking and handles existing mounts and boot entries.
  An exact confirmation is required before writing to the installed system.
 
+Package: syslinuxos-branding
+Installed-Size: 208160
+Maintainer: SysLinuxOS Team <maintainer@syslinuxos.com>
+Architecture: all
+Version: 13.4-1
+Depends: desktop-base, base-files
+Recommends: plymouth
+Priority: optional
+Section: misc
+Filename: pool/main/s/syslinuxos-branding/syslinuxos-branding_13.4-1_all.deb
+Size: 35358476
+SHA256: 7980c33edea10c13fd30ef88a8c32fabc182e12f5586b02b7d75fdb89f72642e
+SHA1: 98cdfbc9d22243fa6c8910849dd76cf0f438563b
+MD5sum: 8a8f5bd388b0fef44f54b1aaae7b03f9
+Description: SysLinuxOS branding — icone, temi, identità OS
+ Pacchetto branding completo per SysLinuxOS.
+ Include: tema desktop (wallpaper, login, lockscreen), tema Plymouth,
+ icone e emblemi personalizzati, identità OS (os-release, issue).
+ .
+ Le modifiche sopravvivono ad apt remove. Solo apt purge ripristina Debian.
+
 Package: syslinuxos-care
 Architecture: amd64
 Depends: apt, dpkg, pkexec, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11)
