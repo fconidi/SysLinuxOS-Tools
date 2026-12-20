@@ -69,6 +69,7 @@ sudo apt update
 | [`syslinuxos-conky-ring`](https://github.com/fconidi/syslinuxos-conky-ring) | Ring-style Conky theme with auto-scaling |
 | [`syslinuxos-wifi-analyzer`](https://github.com/fconidi/syslinuxos-wifi-analyzer) | WiFi access point discovery, signal tracking and audible proximity feedback |
 | `syslinuxos-snapshots` | Btrfs snapshots and rollback: snapper, snapshots in the GRUB menu and the `syslinuxos-rollback` helper (distributed only through this repository) |
+| [`syslinuxos-network-diagnostics`](https://github.com/fconidi/syslinuxos-network-diagnostics) | Guided network diagnostics: system resolver, default route, resolver comparison, TCP and TLS with a redacted report |
 | [`syslinuxos-network-neighbors`](https://github.com/fconidi/syslinuxos-network-neighbors) | Show the switch, port and VLAN ID directly connected to each interface using LLDP |
 | [`vlanmanager`](https://github.com/fconidi/VlanManager) | Create and manage 802.1Q VLANs on wired interfaces through NetworkManager |
 | [`ssh-easygui`](https://github.com/fconidi/ssh-easygui) | Named SSH connections with per-host keys and pinned host keys (also: `ssh-easygui-desktop` GTK front-end, `ssh-easygui-receive` for inbound access) |

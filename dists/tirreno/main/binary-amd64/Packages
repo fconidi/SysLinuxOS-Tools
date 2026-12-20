@@ -609,6 +609,23 @@ Description: Graphical job scheduling for SysLinuxOS
  English interface with Italian, French, German and Spanish translations.
  Independently maintained by SysLinuxOS; distributed under GPL-3+.
 
+Package: syslinuxos-network-diagnostics
+Version: 0.3.0
+Architecture: all
+Maintainer: Franco Conidi <fconidi@gmail.com>
+Homepage: https://github.com/fconidi/syslinuxos-network-diagnostics
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, iproute2, ca-certificates
+Priority: optional
+Section: net
+Filename: pool/main/s/syslinuxos-network-diagnostics/syslinuxos-network-diagnostics_0.3.0_all.deb
+Size: 90136
+SHA256: 5127bf959d53da300e3fa6a8458fe9c4f0514b4ac2ae6e81596d2bf271165ea1
+SHA1: 908bbcdd3bd11c7372084f1fd2d356e2af434635
+MD5sum: 631909b041d4b24224b8eb9023f6d1a0
+Description: Guided network connection diagnostics for SysLinuxOS
+ Checks name resolution, route, TCP connectivity and optional TLS for one
+ target at a time. Shows the evidence and can export a locally redacted report.
+
 Package: syslinuxos-network-neighbors
 Version: 0.1.4
 Architecture: all
